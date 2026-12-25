@@ -1,0 +1,9 @@
+slug = "cathrynlavery-diagram-design"
+name = "diagram-design"
+repo = "cathrynlavery/diagram-design"
+path = "skills/diagram-design"
+kind = "skill"
+category = "media"
+blurb = "Draws branded diagrams, from architecture and sequence to timelines and radar charts."
+has_scripts = true
+license = "MIT"

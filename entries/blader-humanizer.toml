@@ -1,0 +1,9 @@
+slug = "blader-humanizer"
+name = "humanizer"
+repo = "blader/humanizer"
+path = "."
+kind = "skill"
+category = "research"
+blurb = "Edits prose that sounds machine-written without changing what it says."
+has_scripts = true
+license = "MIT"
