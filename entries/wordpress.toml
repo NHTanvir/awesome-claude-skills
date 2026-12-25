@@ -1,0 +1,9 @@
+slug = "wordpress"
+name = "wordpress"
+repo = "WordPress/agent-skills"
+path = "skills"
+kind = "pack"
+category = "frameworks"
+blurb = "Blocks, block themes, plugins, the REST API, WP-CLI, Playground and performance."
+has_scripts = true
+license = "GPL-2.0-or-later"

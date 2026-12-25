@@ -1,0 +1,9 @@
+slug = "trigger-dev"
+name = "trigger-dev"
+repo = "triggerdotdev/skills"
+path = "."
+kind = "pack"
+category = "cloud"
+blurb = "Trigger.dev setup, background tasks, realtime updates, chat agents and cost checks."
+has_scripts = true
+license = "none"

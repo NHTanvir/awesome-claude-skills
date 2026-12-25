@@ -1,0 +1,9 @@
+slug = "vercel-labs-web-design-guidelines"
+name = "web-design-guidelines"
+repo = "vercel-labs/agent-skills"
+path = "skills/web-design-guidelines"
+kind = "skill"
+category = "frontend"
+blurb = "Reviews interface code against Vercel's Web Interface Guidelines, loaded fresh for each review."
+has_scripts = false
+license = "none"
