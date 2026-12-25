@@ -1,0 +1,10 @@
+slug = "nhtanvir-godot"
+name = "godot"
+repo = "NHTanvir/godot-game-skills"
+path = "skills"
+kind = "pack"
+category = "frameworks"
+blurb = "Scenes, GDScript and assets for Godot 4, with checks that the project opens and runs."
+has_scripts = true
+license = "MIT"
+maintainer = true
