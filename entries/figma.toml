@@ -1,0 +1,9 @@
+slug = "figma"
+name = "figma"
+repo = "figma/mcp-server-guide"
+path = "skills"
+kind = "pack"
+category = "frontend"
+blurb = "Figma's skills for reading designs into code and building screens and libraries in Figma."
+has_scripts = true
+license = "none"

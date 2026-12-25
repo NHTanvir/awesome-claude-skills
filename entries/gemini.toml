@@ -1,0 +1,9 @@
+slug = "gemini"
+name = "gemini"
+repo = "google-gemini/gemini-skills"
+path = "skills"
+kind = "pack"
+category = "ai"
+blurb = "Google's skills for the Gemini API: text, live audio, embeddings and world models."
+has_scripts = true
+license = "Apache-2.0"
