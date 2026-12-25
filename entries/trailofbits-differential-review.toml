@@ -1,0 +1,9 @@
+slug = "trailofbits-differential-review"
+name = "differential-review"
+repo = "trailofbits/skills"
+path = "plugins/differential-review/skills/differential-review"
+kind = "skill"
+category = "security"
+blurb = "Reviews a diff for security: Git history, callers affected and missing tests."
+has_scripts = false
+license = "CC-BY-SA-4.0"

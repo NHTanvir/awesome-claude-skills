@@ -1,0 +1,9 @@
+slug = "teng-lin-notebooklm"
+name = "notebooklm"
+repo = "teng-lin/notebooklm-py"
+path = "."
+kind = "skill"
+category = "research"
+blurb = "Runs Google's Gemini Notebook through the notebooklm command line: sources, chat and generated files."
+has_scripts = true
+license = "MIT"

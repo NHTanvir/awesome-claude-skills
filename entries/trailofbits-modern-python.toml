@@ -1,0 +1,9 @@
+slug = "trailofbits-modern-python"
+name = "modern-python"
+repo = "trailofbits/skills"
+path = "plugins/modern-python/skills/modern-python"
+kind = "skill"
+category = "frameworks"
+blurb = "Sets up Python projects with uv, ruff and ty, and moves old ones off pip, Poetry and mypy."
+has_scripts = false
+license = "CC-BY-SA-4.0"
