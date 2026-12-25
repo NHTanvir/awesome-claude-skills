@@ -1,0 +1,9 @@
+slug = "redis"
+name = "redis"
+repo = "redis/agent-skills"
+path = "skills"
+kind = "pack"
+category = "cloud"
+blurb = "Data types, clustering, connections and observability in Redis, and agent memory on top of it."
+has_scripts = false
+license = "MIT"

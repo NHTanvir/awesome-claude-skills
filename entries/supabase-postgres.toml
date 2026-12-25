@@ -1,0 +1,9 @@
+slug = "supabase-postgres"
+name = "supabase-postgres-best-practices"
+repo = "supabase/agent-skills"
+path = "skills/supabase-postgres-best-practices"
+kind = "skill"
+category = "cloud"
+blurb = "Supabase's rules for PostgreSQL schemas, indexes, row security, locks and migrations."
+has_scripts = false
+license = "MIT"
