@@ -1,0 +1,9 @@
+slug = "obra-superpowers"
+name = "superpowers"
+repo = "obra/superpowers"
+path = "skills"
+kind = "pack"
+category = "engineering"
+blurb = "Brainstorm, plan, write the test first, debug by root cause and request a review."
+has_scripts = true
+license = "MIT"

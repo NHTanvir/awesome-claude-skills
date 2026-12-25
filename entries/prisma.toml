@@ -1,0 +1,9 @@
+slug = "prisma"
+name = "prisma"
+repo = "prisma/skills"
+path = "."
+kind = "pack"
+category = "cloud"
+blurb = "Setup, client queries, command line, driver adapters and version upgrades for Prisma."
+has_scripts = true
+license = "MIT"
