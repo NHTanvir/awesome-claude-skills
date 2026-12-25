@@ -1,0 +1,9 @@
+slug = "healthvietnam-skills"
+name = "health-vietnam"
+repo = "healthvietnam/healthvietnam.com"
+path = "skills"
+kind = "pack"
+category = "research"
+blurb = "Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities."
+has_scripts = false
+license = "CC-BY-4.0"
