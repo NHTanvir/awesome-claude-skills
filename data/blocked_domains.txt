@@ -1,0 +1,20 @@
+# Link shorteners and redirect or directory domains. They must not appear in an entry.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+linktr.ee
+producthunt.com
+futurepedia.io
+theresanaiforthat.com
+toolify.ai
+aitools.fyi
+topai.tools
+skillsmp.com
