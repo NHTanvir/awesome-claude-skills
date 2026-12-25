@@ -1,0 +1,9 @@
+slug = "cloudflare"
+name = "cloudflare"
+repo = "cloudflare/skills"
+path = "skills"
+kind = "pack"
+category = "cloud"
+blurb = "Workers, Durable Objects, the Agents SDK, email, Cloudflare One and the command line."
+has_scripts = true
+license = "Apache-2.0"

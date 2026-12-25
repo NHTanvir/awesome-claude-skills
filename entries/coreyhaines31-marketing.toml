@@ -1,0 +1,9 @@
+slug = "coreyhaines31-marketing"
+name = "marketing"
+repo = "coreyhaines31/marketingskills"
+path = "skills"
+kind = "pack"
+category = "business"
+blurb = "Landing pages, email, ads, SEO, pricing, churn and analytics for small software companies."
+has_scripts = true
+license = "MIT"

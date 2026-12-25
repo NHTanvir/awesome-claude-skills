@@ -1,0 +1,9 @@
+slug = "elevenlabs"
+name = "elevenlabs"
+repo = "elevenlabs/skills"
+path = "."
+kind = "pack"
+category = "media"
+blurb = "Speech, transcription, music, sound effects, dubbing and voice agents through the ElevenLabs API."
+has_scripts = true
+license = "MIT"
