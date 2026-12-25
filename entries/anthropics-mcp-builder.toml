@@ -1,0 +1,9 @@
+slug = "anthropics-mcp-builder"
+name = "mcp-builder"
+repo = "anthropics/skills"
+path = "skills/mcp-builder"
+kind = "skill"
+category = "ai"
+blurb = "Guides the design, build and evaluation of an MCP server in Python or TypeScript."
+has_scripts = true
+license = "other"

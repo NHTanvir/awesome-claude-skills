@@ -1,0 +1,9 @@
+slug = "anthropics-skill-creator"
+name = "skill-creator"
+repo = "anthropics/skills"
+path = "skills/skill-creator"
+kind = "skill"
+category = "ai"
+blurb = "Writes a skill, runs test prompts against it and tunes the description so it triggers."
+has_scripts = true
+license = "other"
