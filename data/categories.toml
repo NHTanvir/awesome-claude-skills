@@ -1,0 +1,50 @@
+# Category ids in README order. Every entry uses one of these ids.
+[[category]]
+id = "documents"
+title = "Documents and Office Files"
+intro = "Read, write and convert PDF, Word, Excel and PowerPoint files."
+
+[[category]]
+id = "engineering"
+title = "Engineering Practice"
+intro = "Plan, test, review and debug in steps, in any language."
+
+[[category]]
+id = "frontend"
+title = "Web and Interface Design"
+intro = "Layout, motion, accessibility and page speed."
+
+[[category]]
+id = "frameworks"
+title = "Languages and Frameworks"
+intro = "Rules for one language or framework, most of them written by its own team."
+
+[[category]]
+id = "cloud"
+title = "Databases, Cloud and APIs"
+intro = "Skills for one database, host or API, most of them written by the vendor."
+
+[[category]]
+id = "security"
+title = "Security"
+intro = "Find vulnerabilities in code, contracts and other people's skills."
+
+[[category]]
+id = "ai"
+title = "Machine Learning and Agents"
+intro = "Train and call models, and build agents, skills and MCP servers."
+
+[[category]]
+id = "media"
+title = "Diagrams, Images, Audio and Video"
+intro = "Make diagrams, animations, speech and video."
+
+[[category]]
+id = "research"
+title = "Writing, Notes and Research"
+intro = "Edit prose, work in a notes app and research a topic."
+
+[[category]]
+id = "business"
+title = "Marketing and Product"
+intro = "Marketing, product management and testing a business idea."
