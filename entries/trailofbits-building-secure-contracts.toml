@@ -1,0 +1,9 @@
+slug = "trailofbits-building-secure-contracts"
+name = "building-secure-contracts"
+repo = "trailofbits/skills"
+path = "plugins/building-secure-contracts/skills"
+kind = "pack"
+category = "security"
+blurb = "Smart contract checks for Solana, Cairo, Cosmos, TON, Algorand and Substrate, and audit preparation."
+has_scripts = false
+license = "CC-BY-SA-4.0"

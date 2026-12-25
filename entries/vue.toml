@@ -1,0 +1,9 @@
+slug = "vue"
+name = "vue"
+repo = "vuejs-ai/skills"
+path = "skills"
+kind = "pack"
+category = "frameworks"
+blurb = "Composition, router, Pinia, JSX and testing practices for Vue 3, plus guides for common bugs."
+has_scripts = false
+license = "MIT"

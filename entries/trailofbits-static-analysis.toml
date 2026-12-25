@@ -1,0 +1,9 @@
+slug = "trailofbits-static-analysis"
+name = "static-analysis"
+repo = "trailofbits/skills"
+path = "plugins/static-analysis/skills"
+kind = "pack"
+category = "security"
+blurb = "Runs CodeQL and Semgrep and reads the SARIF results."
+has_scripts = true
+license = "CC-BY-SA-4.0"

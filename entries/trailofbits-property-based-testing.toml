@@ -1,0 +1,9 @@
+slug = "trailofbits-property-based-testing"
+name = "property-based-testing"
+repo = "trailofbits/skills"
+path = "plugins/property-based-testing/skills/property-based-testing"
+kind = "skill"
+category = "engineering"
+blurb = "Writes tests over a whole input domain with Hypothesis, fast-check, proptest and similar tools."
+has_scripts = false
+license = "CC-BY-SA-4.0"
