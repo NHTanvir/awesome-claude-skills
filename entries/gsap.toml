@@ -1,0 +1,9 @@
+slug = "gsap"
+name = "gsap"
+repo = "greensock/gsap-skills"
+path = "skills"
+kind = "pack"
+category = "frontend"
+blurb = "GSAP's own rules for timelines, ScrollTrigger, plugins, React and performance."
+has_scripts = false
+license = "MIT"

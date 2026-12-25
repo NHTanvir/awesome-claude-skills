@@ -1,0 +1,9 @@
+slug = "callstack"
+name = "callstack"
+repo = "callstackincubator/agent-skills"
+path = "skills"
+kind = "pack"
+category = "frameworks"
+blurb = "React Native performance, upgrades, library creation, TV apps and native app migration."
+has_scripts = false
+license = "MIT"

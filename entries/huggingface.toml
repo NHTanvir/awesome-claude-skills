@@ -1,0 +1,9 @@
+slug = "huggingface"
+name = "huggingface"
+repo = "huggingface/skills"
+path = "skills"
+kind = "pack"
+category = "ai"
+blurb = "Hugging Face Hub, datasets, training, papers, Gradio and deployment from the command line."
+has_scripts = true
+license = "Apache-2.0"

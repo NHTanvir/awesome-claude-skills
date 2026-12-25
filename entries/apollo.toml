@@ -1,0 +1,9 @@
+slug = "apollo"
+name = "apollo"
+repo = "apollographql/skills"
+path = "skills"
+kind = "pack"
+category = "cloud"
+blurb = "GraphQL with Apollo Client, Server, Router, Federation, Connectors and the mobile clients."
+has_scripts = true
+license = "MIT"

@@ -1,0 +1,9 @@
+slug = "hashicorp-terraform"
+name = "terraform"
+repo = "hashicorp/agent-skills"
+path = "plugins/terraform"
+kind = "pack"
+category = "cloud"
+blurb = "HashiCorp's skills for writing Terraform modules and tests and for building providers."
+has_scripts = true
+license = "MPL-2.0"

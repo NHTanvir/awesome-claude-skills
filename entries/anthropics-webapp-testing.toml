@@ -1,0 +1,9 @@
+slug = "anthropics-webapp-testing"
+name = "webapp-testing"
+repo = "anthropics/skills"
+path = "skills/webapp-testing"
+kind = "skill"
+category = "engineering"
+blurb = "Drives a local web app with Playwright scripts, takes screenshots and reads browser logs."
+has_scripts = true
+license = "other"

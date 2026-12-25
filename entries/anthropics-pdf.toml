@@ -1,0 +1,9 @@
+slug = "anthropics-pdf"
+name = "pdf"
+repo = "anthropics/skills"
+path = "skills/pdf"
+kind = "skill"
+category = "documents"
+blurb = "Extracts text and tables, merges and splits files, fills forms and runs OCR on scans."
+has_scripts = true
+license = "other"

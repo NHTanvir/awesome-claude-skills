@@ -1,0 +1,9 @@
+slug = "google-workspace-cli"
+name = "google-workspace-cli"
+repo = "googleworkspace/cli"
+path = "skills"
+kind = "pack"
+category = "cloud"
+blurb = "Gmail, Drive, Docs, Sheets, Calendar, Chat and admin reports through the gws command."
+has_scripts = false
+license = "Apache-2.0"

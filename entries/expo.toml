@@ -1,0 +1,9 @@
+slug = "expo"
+name = "expo"
+repo = "expo/skills"
+path = "plugins/expo/skills"
+kind = "pack"
+category = "frameworks"
+blurb = "Expo's skills for navigation, data, native modules, builds, updates and store submission."
+has_scripts = true
+license = "MIT"

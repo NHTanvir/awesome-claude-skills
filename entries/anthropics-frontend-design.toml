@@ -1,0 +1,9 @@
+slug = "anthropics-frontend-design"
+name = "frontend-design"
+repo = "anthropics/skills"
+path = "skills/frontend-design"
+kind = "skill"
+category = "frontend"
+blurb = "Picks a clear visual direction and type so a new interface does not look like a template."
+has_scripts = false
+license = "other"

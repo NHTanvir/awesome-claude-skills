@@ -1,0 +1,9 @@
+slug = "auth0"
+name = "auth0"
+repo = "auth0/agent-skills"
+path = "plugins/auth0/skills/auth0"
+kind = "skill"
+category = "cloud"
+blurb = "Adds Auth0 sign-in, sessions, tokens and API protection to an app."
+has_scripts = true
+license = "Apache-2.0"

@@ -1,0 +1,9 @@
+slug = "emilkowalski"
+name = "emilkowalski"
+repo = "emilkowalski/skills"
+path = "skills"
+kind = "pack"
+category = "frontend"
+blurb = "Interface motion: when to animate, easing, timing, performance and a vocabulary for effects."
+has_scripts = false
+license = "MIT"

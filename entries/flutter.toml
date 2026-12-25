@@ -1,0 +1,9 @@
+slug = "flutter"
+name = "flutter"
+repo = "flutter/agent-plugins"
+path = "skills"
+kind = "pack"
+category = "frameworks"
+blurb = "The Flutter and Dart teams' skills for apps, tests, packages, FFI and migrations."
+has_scripts = false
+license = "BSD-3-Clause"

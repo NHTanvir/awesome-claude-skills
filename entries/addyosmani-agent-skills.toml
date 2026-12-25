@@ -1,0 +1,9 @@
+slug = "addyosmani-agent-skills"
+name = "agent-skills"
+repo = "addyosmani/agent-skills"
+path = "skills"
+kind = "pack"
+category = "engineering"
+blurb = "Covers the life of a change, from context and API design to simplification, CI and deprecation."
+has_scripts = true
+license = "MIT"

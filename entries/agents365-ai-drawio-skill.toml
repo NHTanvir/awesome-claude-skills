@@ -1,0 +1,9 @@
+slug = "agents365-ai-drawio-skill"
+name = "drawio-skill"
+repo = "Agents365-ai/drawio-skill"
+path = "skills/drawio-skill"
+kind = "skill"
+category = "media"
+blurb = "Draws editable draw.io diagrams from a description, code, infrastructure files or SQL."
+has_scripts = true
+license = "LicenseRef-MITNC-1.0"

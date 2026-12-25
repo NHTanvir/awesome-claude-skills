@@ -1,0 +1,9 @@
+slug = "anthropics-xlsx"
+name = "xlsx"
+repo = "anthropics/skills"
+path = "skills/xlsx"
+kind = "skill"
+category = "documents"
+blurb = "Reads, edits, repairs and creates Excel and CSV spreadsheets."
+has_scripts = true
+license = "other"

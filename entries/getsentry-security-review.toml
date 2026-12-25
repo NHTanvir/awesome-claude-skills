@@ -1,0 +1,9 @@
+slug = "getsentry-security-review"
+name = "security-review"
+repo = "getsentry/skills"
+path = "skills/security-review"
+kind = "skill"
+category = "security"
+blurb = "Looks for injection, XSS, authentication, access control and crypto flaws, and states how sure it is."
+has_scripts = false
+license = "Apache-2.0"

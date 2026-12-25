@@ -1,0 +1,9 @@
+slug = "anthropics-doc-coauthoring"
+name = "doc-coauthoring"
+repo = "anthropics/skills"
+path = "skills/doc-coauthoring"
+kind = "skill"
+category = "documents"
+blurb = "Collects context, refines a document in rounds and checks that it works for its readers."
+has_scripts = false
+license = "none"
