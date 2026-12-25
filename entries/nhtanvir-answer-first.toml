@@ -1,0 +1,10 @@
+slug = "nhtanvir-answer-first"
+name = "answer-first"
+repo = "NHTanvir/answer-first-skill"
+path = "skills/answer-first"
+kind = "skill"
+category = "research"
+blurb = "Makes replies start with the answer or next step, without an introduction or closing lines."
+has_scripts = false
+license = "MIT"
+maintainer = true

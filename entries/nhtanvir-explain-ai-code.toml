@@ -1,0 +1,10 @@
+slug = "nhtanvir-explain-ai-code"
+name = "explain-ai-code"
+repo = "NHTanvir/explain-ai-code-skill"
+path = "skills/explain-ai-code"
+kind = "skill"
+category = "engineering"
+blurb = "Explains code an agent just wrote, quizzes you on it and saves the notes."
+has_scripts = true
+license = "MIT"
+maintainer = true

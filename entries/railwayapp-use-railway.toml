@@ -1,0 +1,9 @@
+slug = "railwayapp-use-railway"
+name = "use-railway"
+repo = "railwayapp/railway-skills"
+path = "plugins/railway/skills/use-railway"
+kind = "skill"
+category = "cloud"
+blurb = "Creates Railway projects, adds databases, deploys code and reads logs and traces."
+has_scripts = true
+license = "MIT"

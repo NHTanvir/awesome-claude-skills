@@ -1,0 +1,9 @@
+slug = "nidhinjs-prompt-master"
+name = "prompt-master"
+repo = "nidhinjs/prompt-master"
+path = "."
+kind = "skill"
+category = "ai"
+blurb = "Rewrites a rough request as a prompt for a named AI tool."
+has_scripts = false
+license = "MIT"

@@ -1,0 +1,10 @@
+slug = "nhtanvir-startup-validation"
+name = "startup-validation"
+repo = "NHTanvir/startup-validation-skills"
+path = "skills"
+kind = "pack"
+category = "business"
+blurb = "Tests a software idea with interviews, demand signals, a price test and a go or no-go call."
+has_scripts = true
+license = "MIT"
+maintainer = true

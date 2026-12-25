@@ -1,0 +1,9 @@
+slug = "obsidian"
+name = "obsidian"
+repo = "obsidianmd/obsidian-skills"
+path = "plugins/obsidian/skills"
+kind = "pack"
+category = "research"
+blurb = "Obsidian's skills for its Markdown, Bases, JSON Canvas and command line."
+has_scripts = false
+license = "MIT"

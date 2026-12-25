@@ -1,0 +1,9 @@
+slug = "remotion"
+name = "remotion"
+repo = "remotion-dev/skills"
+path = "skills"
+kind = "pack"
+category = "media"
+blurb = "Remotion's skills for code-made videos: captions, maps, elements, media and rendering."
+has_scripts = true
+license = "none"

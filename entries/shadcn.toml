@@ -1,0 +1,9 @@
+slug = "shadcn"
+name = "shadcn"
+repo = "shadcn-ui/ui"
+path = "skills/shadcn"
+kind = "skill"
+category = "frontend"
+blurb = "Adds, finds, fixes and combines shadcn/ui components with the project's own settings."
+has_scripts = true
+license = "MIT"

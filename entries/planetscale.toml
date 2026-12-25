@@ -1,0 +1,9 @@
+slug = "planetscale"
+name = "planetscale"
+repo = "planetscale/database-skills"
+path = "skills"
+kind = "pack"
+category = "cloud"
+blurb = "PlanetScale's advice for MySQL, PostgreSQL, Vitess and Neki."
+has_scripts = false
+license = "MIT"

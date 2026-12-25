@@ -1,0 +1,9 @@
+slug = "nvidia-skill-inspector"
+name = "skill-inspector"
+repo = "NVIDIA/SkillSpector"
+path = "skills/skill-inspector"
+kind = "skill"
+category = "security"
+blurb = "Checks a downloaded skill for risky instructions and permissions before you install it."
+has_scripts = false
+license = "Apache-2.0"

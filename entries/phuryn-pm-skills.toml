@@ -1,0 +1,9 @@
+slug = "phuryn-pm-skills"
+name = "pm-skills"
+repo = "phuryn/pm-skills"
+path = "."
+kind = "pack"
+category = "business"
+blurb = "Discovery, strategy, experiments, metrics, launches and research for product managers."
+has_scripts = true
+license = "MIT"

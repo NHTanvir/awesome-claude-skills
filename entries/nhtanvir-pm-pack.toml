@@ -1,0 +1,10 @@
+slug = "nhtanvir-pm-pack"
+name = "pm-pack"
+repo = "NHTanvir/pm-skills-pack"
+path = "skills"
+kind = "pack"
+category = "business"
+blurb = "Problem statements, PRDs, prioritization and metrics, with calculators for the numbers."
+has_scripts = true
+license = "MIT"
+maintainer = true

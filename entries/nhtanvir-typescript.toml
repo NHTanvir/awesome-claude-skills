@@ -1,0 +1,10 @@
+slug = "nhtanvir-typescript"
+name = "typescript"
+repo = "NHTanvir/typescript-skills-pack"
+path = "skills"
+kind = "pack"
+category = "frameworks"
+blurb = "Strict types, runtime boundaries, typed errors, tests first and packaging for TypeScript."
+has_scripts = true
+license = "MIT"
+maintainer = true

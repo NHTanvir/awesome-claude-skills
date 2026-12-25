@@ -1,0 +1,10 @@
+slug = "nhtanvir-logseq"
+name = "logseq"
+repo = "NHTanvir/logseq-skills"
+path = "skills"
+kind = "pack"
+category = "research"
+blurb = "Reads and writes Logseq graphs, journals, queries and settings."
+has_scripts = true
+license = "MIT"
+maintainer = true

@@ -1,0 +1,9 @@
+slug = "mattpocock-engineering"
+name = "mattpocock-engineering"
+repo = "mattpocock/skills"
+path = "skills/engineering"
+kind = "pack"
+category = "engineering"
+blurb = "Small skills for specs, prototypes, domain models, bug diagnosis and code review."
+has_scripts = true
+license = "MIT"

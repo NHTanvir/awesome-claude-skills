@@ -1,0 +1,9 @@
+slug = "microsoft-playwright-cli"
+name = "playwright-cli"
+repo = "microsoft/playwright-cli"
+path = "skills/playwright-cli"
+kind = "skill"
+category = "engineering"
+blurb = "Controls a browser from the command line and turns the steps into Playwright tests."
+has_scripts = false
+license = "Apache-2.0"

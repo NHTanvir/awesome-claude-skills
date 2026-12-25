@@ -1,0 +1,10 @@
+slug = "nhtanvir-ux-a11y"
+name = "ux-a11y"
+repo = "NHTanvir/skill-pack-ux-a11y"
+path = "skills"
+kind = "pack"
+category = "frontend"
+blurb = "WCAG 2.2 rules for forms, focus, contrast, zoom and motion, each with a check that can fail."
+has_scripts = true
+license = "MIT"
+maintainer = true
