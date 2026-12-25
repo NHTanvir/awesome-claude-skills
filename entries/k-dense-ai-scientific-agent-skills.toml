@@ -1,0 +1,9 @@
+slug = "k-dense-ai-scientific-agent-skills"
+name = "scientific-agent-skills"
+repo = "K-Dense-AI/scientific-agent-skills"
+path = "skills"
+kind = "pack"
+category = "research"
+blurb = "Skills for biology, chemistry, statistics, lab platforms and scientific Python libraries."
+has_scripts = true
+license = "MIT"

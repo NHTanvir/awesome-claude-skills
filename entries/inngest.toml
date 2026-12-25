@@ -1,0 +1,9 @@
+slug = "inngest"
+name = "inngest"
+repo = "inngest/inngest-skills"
+path = "skills"
+kind = "pack"
+category = "cloud"
+blurb = "Durable functions, events, flow control, middleware and agents on Inngest."
+has_scripts = false
+license = "Apache-2.0"
