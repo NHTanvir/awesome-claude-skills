@@ -1,0 +1,10 @@
+slug = "nhtanvir-baseline-web"
+name = "baseline-web"
+repo = "NHTanvir/baseline-web-skill"
+path = "skills/baseline-web"
+kind = "skill"
+category = "frontend"
+blurb = "Offline guides for modern HTML, CSS and JavaScript that respect your browser support target."
+has_scripts = true
+license = "MIT"
+maintainer = true

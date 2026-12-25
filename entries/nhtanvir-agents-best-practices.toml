@@ -1,0 +1,10 @@
+slug = "nhtanvir-agents-best-practices"
+name = "agents-best-practices"
+repo = "NHTanvir/agents-best-practices-skill"
+path = "skills/agents-best-practices"
+kind = "skill"
+category = "ai"
+blurb = "Designs or audits an agent: loop, tools, permissions, context, memory, evals and cost."
+has_scripts = false
+license = "MIT"
+maintainer = true

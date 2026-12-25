@@ -1,0 +1,10 @@
+slug = "nhtanvir-diagram"
+name = "diagram"
+repo = "NHTanvir/diagram-skill"
+path = "skills/diagram"
+kind = "skill"
+category = "media"
+blurb = "Turns a short text spec into an editable draw.io file and checks it for overlaps and cut-off labels."
+has_scripts = false
+license = "MIT"
+maintainer = true

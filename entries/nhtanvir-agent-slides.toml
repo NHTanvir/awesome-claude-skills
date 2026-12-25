@@ -1,0 +1,10 @@
+slug = "nhtanvir-agent-slides"
+name = "agent-slides"
+repo = "NHTanvir/agent-slides-skill"
+path = "skills/agent-slides"
+kind = "skill"
+category = "documents"
+blurb = "Turns Markdown into one HTML slide file and a PDF, and checks for crowded slides and weak contrast."
+has_scripts = true
+license = "MIT"
+maintainer = true

@@ -1,0 +1,9 @@
+slug = "mvanhorn-last30days"
+name = "last30days"
+repo = "mvanhorn/last30days-skill"
+path = "skills/last30days"
+kind = "skill"
+category = "research"
+blurb = "Collects what people said about a topic in the last month across social sites and forums."
+has_scripts = true
+license = "MIT"
