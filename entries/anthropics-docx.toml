@@ -1,0 +1,9 @@
+slug = "anthropics-docx"
+name = "docx"
+repo = "anthropics/skills"
+path = "skills/docx"
+kind = "skill"
+category = "documents"
+blurb = "Creates and edits Word files, with tracked changes, comments and templates."
+has_scripts = true
+license = "other"

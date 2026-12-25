@@ -1,0 +1,9 @@
+slug = "angular-developer"
+name = "angular-developer"
+repo = "angular/skills"
+path = "angular-developer"
+kind = "skill"
+category = "frameworks"
+blurb = "The Angular team's rules for signals, forms, routing, server rendering and testing."
+has_scripts = false
+license = "MIT"

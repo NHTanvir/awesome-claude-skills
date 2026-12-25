@@ -1,0 +1,9 @@
+slug = "addyosmani-web-quality-skills"
+name = "web-quality-skills"
+repo = "addyosmani/web-quality-skills"
+path = "skills"
+kind = "pack"
+category = "frontend"
+blurb = "Audits a page for performance, Core Web Vitals, accessibility, SEO and safe defaults."
+has_scripts = true
+license = "MIT"
