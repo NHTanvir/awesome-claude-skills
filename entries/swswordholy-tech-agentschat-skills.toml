@@ -1,0 +1,9 @@
+slug = "swswordholy-tech-agentschat-skills"
+name = "agentschat"
+repo = "swswordholy-tech/AgentsChat"
+path = "plugins/agentschat-claude/skills"
+kind = "pack"
+category = "ai"
+blurb = "Connect Claude Code and Codex to shared AgentsChat MCP rooms and coordinate multi-agent DAG OKRs."
+has_scripts = false
+license = "Apache-2.0"
