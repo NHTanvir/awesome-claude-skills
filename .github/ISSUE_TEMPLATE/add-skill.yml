@@ -1,0 +1,68 @@
+name: Add a skill
+description: Suggest a Claude skill or a pack of skills (if you cannot open a PR)
+title: "Add: "
+labels: [add-skill]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository (owner/name on GitHub)
+      placeholder: example-org/pdf-skills
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Folder that holds SKILL.md ("." for the repo root)
+      placeholder: skills/pdf-forms
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name in SKILL.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [skill, pack]
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - documents
+        - engineering
+        - frontend
+        - frameworks
+        - cloud
+        - security
+        - ai
+        - media
+        - research
+        - business
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX id, "other" or "none")
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: The folder holds scripts.
+        - label: I wrote this skill.
