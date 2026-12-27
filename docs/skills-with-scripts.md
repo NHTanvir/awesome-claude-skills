@@ -55,7 +55,7 @@ A skill with scripts holds code that Claude may run on your machine. An entry co
 | [wordpress](https://github.com/WordPress/agent-skills/tree/HEAD/skills) by WordPress | Blocks, block themes, plugins, the REST API, WP-CLI, Playground and performance. | 20 | GPL-2.0-or-later | yes | ok |
 | [xlsx](https://github.com/anthropics/skills/tree/HEAD/skills/xlsx) by anthropics | Reads, edits, repairs and creates Excel and CSV spreadsheets. | 1 | custom license | yes | ok |
 
-## Text only (26)
+## Text only (27)
 
 Text can also ask Claude to run a command, so read these too.
 
@@ -74,6 +74,7 @@ Text can also ask Claude to run a command, so read these too.
 | [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) by anthropics | Picks a clear visual direction and type so a new interface does not look like a template. | 1 | custom license | no | ok |
 | [google-workspace-cli](https://github.com/googleworkspace/cli/tree/HEAD/skills) by googleworkspace | Gmail, Drive, Docs, Sheets, Calendar, Chat and admin reports through the gws command. | 95 | Apache-2.0 | no | ok |
 | [gsap](https://github.com/greensock/gsap-skills/tree/HEAD/skills) by greensock | GSAP's own rules for timelines, ScrollTrigger, plugins, React and performance. | 8 | MIT | no | ok |
+| [health-vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills) by healthvietnam | Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities. | 1 | CC-BY-4.0 | no | unchecked |
 | [inngest](https://github.com/inngest/inngest-skills/tree/HEAD/skills) by inngest | Durable functions, events, flow control, middleware and agents on Inngest. | 15 | Apache-2.0 | no | ok |
 | [modern-python](https://github.com/trailofbits/skills/tree/HEAD/plugins/modern-python/skills/modern-python) by trailofbits | Sets up Python projects with uv, ruff and ty, and moves old ones off pip, Poetry and mypy. | 1 | CC-BY-SA-4.0 | no | ok |
 | [obsidian](https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills) by obsidianmd | Obsidian's skills for its Markdown, Bases, JSON Canvas and command line. | 7 | MIT | no | ok |

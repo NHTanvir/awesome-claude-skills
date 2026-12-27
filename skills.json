@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 72,
+  "count": 73,
   "skills": [
     {
       "slug": "addyosmani-agent-skills",
@@ -465,6 +465,22 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "GSAP's own rules for timelines, ScrollTrigger, plugins, React and performance."
+    },
+    {
+      "slug": "healthvietnam-skills",
+      "name": "health-vietnam",
+      "kind": "pack",
+      "repo": "healthvietnam/healthvietnam.com",
+      "path": "skills",
+      "url": "https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills",
+      "category": "research",
+      "license": "CC-BY-4.0",
+      "has_scripts": false,
+      "skills": null,
+      "valid": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities."
     },
     {
       "slug": "huggingface",
