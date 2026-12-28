@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "count": 74,
   "skills": [
     {
@@ -316,8 +316,8 @@
       "category": "frontend",
       "license": "MIT",
       "has_scripts": false,
-      "skills": 23,
-      "valid": 23,
+      "skills": 17,
+      "valid": 17,
       "maintainer": false,
       "health": "ok",
       "blurb": "Interface motion: when to animate, easing, timing, performance and a vocabulary for effects."
@@ -364,10 +364,10 @@
       "category": "research",
       "license": "MIT",
       "has_scripts": false,
-      "skills": null,
-      "valid": null,
+      "skills": 3,
+      "valid": 3,
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP."
     },
     {
@@ -492,10 +492,10 @@
       "category": "research",
       "license": "CC-BY-4.0",
       "has_scripts": false,
-      "skills": null,
-      "valid": null,
+      "skills": 5,
+      "valid": 5,
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities."
     },
     {

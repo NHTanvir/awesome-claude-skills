@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "entries": {
     "addyosmani-agent-skills": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T22:03:09Z",
+      "pushed_at": "2026-12-23T22:32:00Z",
       "skills": 26,
       "valid": 26,
       "has_scripts": true,
@@ -21,7 +21,7 @@
     },
     "agents365-ai-drawio-skill": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-22T13:02:06Z",
+      "pushed_at": "2026-12-26T01:53:49Z",
       "licensed": true,
       "has_scripts": true,
       "own_license": true,
@@ -29,7 +29,7 @@
     },
     "angular-developer": {
       "license": null,
-      "pushed_at": "2026-12-23T04:46:31Z",
+      "pushed_at": "2026-12-24T01:12:23Z",
       "has_scripts": false,
       "own_license": true,
       "state": "ok"
@@ -123,7 +123,7 @@
     },
     "apollo": {
       "license": "MIT",
-      "pushed_at": "2026-12-20T14:44:26Z",
+      "pushed_at": "2026-12-23T15:49:41Z",
       "skills": 15,
       "valid": 15,
       "has_scripts": true,
@@ -132,14 +132,14 @@
     },
     "auth0": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T07:16:31Z",
+      "pushed_at": "2026-12-24T08:51:30Z",
       "has_scripts": true,
       "own_license": true,
       "state": "ok"
     },
     "blader-humanizer": {
       "license": "MIT",
-      "pushed_at": "2026-12-19T23:47:48Z",
+      "pushed_at": "2026-12-24T07:18:52Z",
       "licensed": true,
       "has_scripts": true,
       "own_license": true,
@@ -156,7 +156,7 @@
     },
     "cathrynlavery-diagram-design": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T19:59:33Z",
+      "pushed_at": "2026-12-26T19:29:46Z",
       "has_scripts": true,
       "own_license": true,
       "state": "ok"
@@ -172,7 +172,7 @@
     },
     "coreyhaines31-marketing": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T00:21:22Z",
+      "pushed_at": "2026-12-25T20:59:32Z",
       "skills": 53,
       "valid": 53,
       "has_scripts": true,
@@ -190,9 +190,9 @@
     },
     "emilkowalski": {
       "license": "MIT",
-      "pushed_at": "2026-12-17T15:15:45Z",
-      "skills": 23,
-      "valid": 23,
+      "pushed_at": "2026-12-28T05:56:09Z",
+      "skills": 17,
+      "valid": 17,
       "has_scripts": false,
       "own_license": false,
       "state": "ok"
@@ -203,6 +203,15 @@
       "skills": 23,
       "valid": 23,
       "has_scripts": true,
+      "own_license": false,
+      "state": "ok"
+    },
+    "fieldgridapi-fieldgrid-web-data": {
+      "license": "MIT",
+      "pushed_at": "2026-12-28T09:37:26Z",
+      "skills": 3,
+      "valid": 3,
+      "has_scripts": false,
       "own_license": false,
       "state": "ok"
     },
@@ -268,6 +277,15 @@
       "own_license": false,
       "state": "ok"
     },
+    "healthvietnam-skills": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T09:59:01Z",
+      "skills": 5,
+      "valid": 5,
+      "has_scripts": false,
+      "own_license": false,
+      "state": "ok"
+    },
     "huggingface": {
       "license": "Apache-2.0",
       "pushed_at": "2026-12-17T13:46:03Z",
@@ -288,7 +306,7 @@
     },
     "k-dense-ai-scientific-agent-skills": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T09:16:34Z",
+      "pushed_at": "2026-12-28T09:16:40Z",
       "skills": 177,
       "valid": 177,
       "has_scripts": true,
@@ -297,7 +315,7 @@
     },
     "mattpocock-engineering": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T11:32:25Z",
+      "pushed_at": "2026-12-27T21:34:04Z",
       "skills": 20,
       "valid": 20,
       "has_scripts": true,
@@ -306,14 +324,14 @@
     },
     "microsoft-playwright-cli": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T14:50:26Z",
+      "pushed_at": "2026-12-28T09:29:21Z",
       "has_scripts": false,
       "own_license": false,
       "state": "ok"
     },
     "mvanhorn-last30days": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T06:28:18Z",
+      "pushed_at": "2026-12-28T06:36:43Z",
       "has_scripts": true,
       "own_license": true,
       "state": "ok"
@@ -424,14 +442,14 @@
     },
     "nvidia-skill-inspector": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-18T19:04:22Z",
+      "pushed_at": "2026-12-28T15:25:12Z",
       "has_scripts": false,
       "own_license": false,
       "state": "ok"
     },
     "obra-superpowers": {
       "license": "MIT",
-      "pushed_at": "2026-12-18T17:52:18Z",
+      "pushed_at": "2026-12-25T21:18:50Z",
       "skills": 15,
       "valid": 15,
       "has_scripts": true,
@@ -458,7 +476,7 @@
     },
     "planetscale": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T18:07:46Z",
+      "pushed_at": "2026-12-23T17:07:17Z",
       "skills": 4,
       "valid": 4,
       "has_scripts": false,
@@ -467,7 +485,7 @@
     },
     "prisma": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T06:19:01Z",
+      "pushed_at": "2026-12-26T09:57:56Z",
       "skills": 11,
       "valid": 11,
       "has_scripts": true,
@@ -492,7 +510,7 @@
     },
     "remotion": {
       "license": null,
-      "pushed_at": "2026-12-21T15:11:16Z",
+      "pushed_at": "2026-12-28T09:48:53Z",
       "skills": 14,
       "valid": 14,
       "has_scripts": true,
@@ -501,7 +519,7 @@
     },
     "shadcn": {
       "license": "MIT",
-      "pushed_at": "2026-12-19T08:16:40Z",
+      "pushed_at": "2026-12-28T07:10:54Z",
       "has_scripts": true,
       "own_license": false,
       "state": "ok"
@@ -515,7 +533,7 @@
     },
     "teng-lin-notebooklm": {
       "license": "MIT",
-      "pushed_at": "2026-12-20T23:26:41Z",
+      "pushed_at": "2026-12-27T22:03:22Z",
       "licensed": false,
       "has_scripts": true,
       "own_license": true,
@@ -523,7 +541,7 @@
     },
     "trailofbits-building-secure-contracts": {
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-17T16:36:14Z",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "skills": 11,
       "valid": 11,
       "has_scripts": false,
@@ -532,28 +550,28 @@
     },
     "trailofbits-differential-review": {
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-17T16:36:14Z",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "has_scripts": false,
       "own_license": false,
       "state": "ok"
     },
     "trailofbits-modern-python": {
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-17T16:36:14Z",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "has_scripts": false,
       "own_license": false,
       "state": "ok"
     },
     "trailofbits-property-based-testing": {
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-17T16:36:14Z",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "has_scripts": false,
       "own_license": false,
       "state": "ok"
     },
     "trailofbits-static-analysis": {
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-17T16:36:14Z",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "skills": 3,
       "valid": 3,
       "has_scripts": true,

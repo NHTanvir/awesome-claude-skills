@@ -7,7 +7,7 @@ Layout, motion, accessibility and page speed.
 | Skill | What it does | Skills | License | Scripts | Health |
 | --- | --- | --- | --- | --- | --- |
 | [baseline-web](https://github.com/NHTanvir/baseline-web-skill/tree/HEAD/skills/baseline-web) by NHTanvir | Offline guides for modern HTML, CSS and JavaScript that respect your browser support target. | 1 | MIT | yes | ok |
-| [emilkowalski](https://github.com/emilkowalski/skills/tree/HEAD/skills) by emilkowalski | Interface motion: when to animate, easing, timing, performance and a vocabulary for effects. | 23 | MIT | no | ok |
+| [emilkowalski](https://github.com/emilkowalski/skills/tree/HEAD/skills) by emilkowalski | Interface motion: when to animate, easing, timing, performance and a vocabulary for effects. | 17 | MIT | no | ok |
 | [figma](https://github.com/figma/mcp-server-guide/tree/HEAD/skills) by figma | Figma's skills for reading designs into code and building screens and libraries in Figma. | 18 | no license | yes | ok |
 | [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) by anthropics | Picks a clear visual direction and type so a new interface does not look like a template. | 1 | custom license | no | ok |
 | [gsap](https://github.com/greensock/gsap-skills/tree/HEAD/skills) by greensock | GSAP's own rules for timelines, ScrollTrigger, plugins, React and performance. | 8 | MIT | no | ok |

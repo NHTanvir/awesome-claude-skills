@@ -7,8 +7,8 @@ Edit prose, work in a notes app and research a topic.
 | Skill | What it does | Skills | License | Scripts | Health |
 | --- | --- | --- | --- | --- | --- |
 | [answer-first](https://github.com/NHTanvir/answer-first-skill/tree/HEAD/skills/answer-first) by NHTanvir | Makes replies start with the answer or next step, without an introduction or closing lines. | 1 | MIT | no | ok |
-| [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/HEAD/skills) by fieldgridapi | Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP. | 1 | MIT | no | unchecked |
-| [health-vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills) by healthvietnam | Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities. | 1 | CC-BY-4.0 | no | unchecked |
+| [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/HEAD/skills) by fieldgridapi | Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP. | 3 | MIT | no | ok |
+| [health-vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills) by healthvietnam | Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities. | 5 | CC-BY-4.0 | no | ok |
 | [humanizer](https://github.com/blader/humanizer) by blader | Edits prose that sounds machine-written without changing what it says. | 1 | MIT | yes | ok |
 | [last30days](https://github.com/mvanhorn/last30days-skill/tree/HEAD/skills/last30days) by mvanhorn | Collects what people said about a topic in the last month across social sites and forums. | 1 | MIT | yes | ok |
 | [logseq](https://github.com/NHTanvir/logseq-skills/tree/HEAD/skills) by NHTanvir | Reads and writes Logseq graphs, journals, queries and settings. | 5 | MIT | yes | ok |
