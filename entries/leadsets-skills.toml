@@ -1,0 +1,9 @@
+slug = "leadsets-skills"
+name = "leadsets-skills"
+repo = "leadsets/leadsets-skills"
+path = "skills"
+kind = "pack"
+category = "productivity"
+blurb = "Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via Leadsets MCP."
+has_scripts = false
+license = "MIT"
