@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 73,
+  "count": 74,
   "skills": [
     {
       "slug": "addyosmani-agent-skills",
@@ -353,6 +353,22 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Expo's skills for navigation, data, native modules, builds, updates and store submission."
+    },
+    {
+      "slug": "fieldgridapi-fieldgrid-web-data",
+      "name": "fieldgrid-web-data",
+      "kind": "pack",
+      "repo": "fieldgridapi/fieldgrid-mcp",
+      "path": "skills",
+      "url": "https://github.com/fieldgridapi/fieldgrid-mcp/tree/HEAD/skills",
+      "category": "research",
+      "license": "MIT",
+      "has_scripts": false,
+      "skills": null,
+      "valid": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP."
     },
     {
       "slug": "figma",

@@ -55,7 +55,7 @@ A skill with scripts holds code that Claude may run on your machine. An entry co
 | [wordpress](https://github.com/WordPress/agent-skills/tree/HEAD/skills) by WordPress | Blocks, block themes, plugins, the REST API, WP-CLI, Playground and performance. | 20 | GPL-2.0-or-later | yes | ok |
 | [xlsx](https://github.com/anthropics/skills/tree/HEAD/skills/xlsx) by anthropics | Reads, edits, repairs and creates Excel and CSV spreadsheets. | 1 | custom license | yes | ok |
 
-## Text only (27)
+## Text only (28)
 
 Text can also ask Claude to run a command, so read these too.
 
@@ -70,6 +70,7 @@ Text can also ask Claude to run a command, so read these too.
 | [differential-review](https://github.com/trailofbits/skills/tree/HEAD/plugins/differential-review/skills/differential-review) by trailofbits | Reviews a diff for security: Git history, callers affected and missing tests. | 1 | CC-BY-SA-4.0 | no | ok |
 | [doc-coauthoring](https://github.com/anthropics/skills/tree/HEAD/skills/doc-coauthoring) by anthropics | Collects context, refines a document in rounds and checks that it works for its readers. | 1 | no license | no | ok |
 | [emilkowalski](https://github.com/emilkowalski/skills/tree/HEAD/skills) by emilkowalski | Interface motion: when to animate, easing, timing, performance and a vocabulary for effects. | 23 | MIT | no | ok |
+| [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/HEAD/skills) by fieldgridapi | Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP. | 1 | MIT | no | unchecked |
 | [flutter](https://github.com/flutter/agent-plugins/tree/HEAD/skills) by flutter | The Flutter and Dart teams' skills for apps, tests, packages, FFI and migrations. | 25 | BSD-3-Clause | no | ok |
 | [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) by anthropics | Picks a clear visual direction and type so a new interface does not look like a template. | 1 | custom license | no | ok |
 | [google-workspace-cli](https://github.com/googleworkspace/cli/tree/HEAD/skills) by googleworkspace | Gmail, Drive, Docs, Sheets, Calendar, Chat and admin reports through the gws command. | 95 | Apache-2.0 | no | ok |

@@ -13,7 +13,7 @@ A skill is a folder with a `SKILL.md` file that teaches Claude one job. The list
 
 CI checks that SKILL.md exists at path and that name and description are valid. Green PRs are reviewed within 48 hours and merged with a merge commit. Plugins and marketplaces belong in [awesome-claude-plugins](https://github.com/NHTanvir/awesome-claude-plugins).
 
-**35 single skills and 38 packs** with 827 skills, last checked on 2026-12-23.
+**35 single skills and 39 packs** with 827 skills, last checked on 2026-12-23.
 
 ## Contents
 
@@ -137,6 +137,7 @@ Make diagrams, animations, speech and video.
 Edit prose, work in a notes app and research a topic.
 
 - [`answer-first`](https://github.com/NHTanvir/answer-first-skill/tree/HEAD/skills/answer-first) - Makes replies start with the answer or next step, without an introduction or closing lines. By `NHTanvir`, MIT, (maintainer).
+- [`fieldgrid-web-data`](https://github.com/fieldgridapi/fieldgrid-mcp/tree/HEAD/skills) - Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP. By `fieldgridapi`, MIT.
 - [`health-vietnam`](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills) - Calculates clinical scores, interprets labs, plans nutrition, and searches medical facilities. By `healthvietnam`, CC-BY-4.0.
 - [`humanizer`](https://github.com/blader/humanizer) - Edits prose that sounds machine-written without changing what it says. By `blader`, MIT, **ships scripts**.
 - [`last30days`](https://github.com/mvanhorn/last30days-skill/tree/HEAD/skills/last30days) - Collects what people said about a topic in the last month across social sites and forums. By `mvanhorn`, MIT, **ships scripts**.
