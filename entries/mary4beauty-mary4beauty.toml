@@ -1,0 +1,10 @@
+slug = "mary4beauty-mary4beauty"
+name = "mary4beauty"
+repo = "Mary4Beauty/mary4beauty-skills"
+path = "skills/mary4beauty"
+kind = "skill"
+category = "research"
+blurb = "Checks official salon pages for current treatments, prices, first-visit details and booking links."
+has_scripts = false
+license = "MIT"
+maintainer = false
