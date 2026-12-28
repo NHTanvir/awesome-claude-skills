@@ -1,0 +1,9 @@
+slug = "fieldgridapi-fieldgrid-web-data"
+name = "fieldgrid-web-data"
+repo = "fieldgridapi/fieldgrid-mcp"
+path = "skills"
+kind = "pack"
+category = "research"
+blurb = "Queries 18 live public web data sources (App Store, Play, Shopify, ATS jobs, YC, HN, Chrome Web Store, Bluesky) via key-free MCP."
+has_scripts = false
+license = "MIT"
