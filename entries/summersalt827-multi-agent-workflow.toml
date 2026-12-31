@@ -1,0 +1,9 @@
+slug = "summersalt827-multi-agent-workflow"
+name = "multi-agent-workflow"
+repo = "summersalt827/multi-agent-workflow"
+path = "."
+kind = "skill"
+category = "engineering"
+blurb = "Multi-agent build/verify/decide pipeline: one agent builds, another verifies with test gates, a human decides."
+has_scripts = false
+license = "MIT"
