@@ -1,0 +1,9 @@
+name = "investing-skills"
+vendor = "ValuEdge"
+repo = "valuedge-app/investing-skills"
+ref = "main"
+path = "skills/investing/SKILL.md"
+category = "business"
+blurb = "16 standalone investing skills for Claude: test a stock thesis, reverse a DCF, trace cash, review portfolio risk and replay trades using your own figures. No connector required."
+official = true
+maintainer = true
