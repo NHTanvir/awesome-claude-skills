@@ -4,6 +4,6 @@ repo = "summersalt827/multi-agent-workflow"
 path = "."
 kind = "skill"
 category = "engineering"
-blurb = "Multi-agent build/verify/decide pipeline: one agent builds, another verifies with test gates, a human decides."
+blurb = "Chinese-language build pipeline: WorkBuddy builds each subsystem, Claude Code merges and tests it, a human decides."
 has_scripts = false
 license = "MIT"
