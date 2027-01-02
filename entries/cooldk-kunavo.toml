@@ -1,0 +1,9 @@
+slug = "cooldk-kunavo"
+name = "kunavo"
+repo = "cooldk/kunavo-claude-plugin"
+path = "skills/kunavo"
+kind = "skill"
+category = "media"
+blurb = "Checks the price before starting a prepaid video job, then tracks it by task ID and reports usage for the configured API key."
+has_scripts = false
+license = "MIT"
